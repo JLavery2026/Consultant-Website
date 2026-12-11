@@ -226,6 +226,12 @@ nav.main a:hover::after, nav.main a.current::after { transform: scaleX(1); trans
 .btn.solid:hover { background: transparent; color: var(--ink); }
 
 .press-head, .tools-head { font-weight: 900; text-transform: uppercase; font-size: clamp(28px, 3vw, 44px); margin: 64px 0 10px; }
+.tech-tools-stage { background: #101010; }
+.tech-tools-stage > .work-play { background: transparent; }
+.tech-tools-stage > .work-play::after { content: none; }
+.tech-tools-stage > .work-play span { background: #d22c30d9; }
+.tech-tools-stage > .work-play:is(:hover, :focus-visible) span { background: #fff; color: #d22c30; }
+.tech-tools-stage > .work-play[hidden] { display: none; }
 .press, .tools { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .press li, .tools li { border-bottom: 1px solid var(--line); }
 .press a { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 20px; padding: 18px 0; text-decoration: none; }
@@ -320,7 +326,7 @@ nav.main a:hover::after, nav.main a.current::after { transform: scaleX(1); trans
 .feature { position: relative; overflow: hidden; margin-top: 56px; background: var(--blue); color: #fff; padding: clamp(28px, 4vw, 52px); border-radius: 14px; }
 #tech .feature {
   background: linear-gradient(rgb(22 10 27 / 28%), rgb(22 10 27 / 28%)),
-    #6b3068 url("./work-media/tech-results-gradient.webp") center / cover no-repeat;
+    #6b3068 url("/work-media/tech-results-gradient.webp") center / cover no-repeat;
 }
 .feature .inner { position: relative; }
 .feature .shapes::before { width: 1600px; transform: translate(-30%, -50%); }
@@ -523,7 +529,7 @@ body[data-view="news"] nav.main a::after { background: #000; }
 body[data-view="news"] footer.site .reveal { --rc: #000; }
 body[data-view="news"] .logo img, body[data-view="news"] footer.site .fine img { filter: brightness(0); }
 </style>
-<link rel="stylesheet" href="./new-work.css?v=20">
+<link rel="stylesheet" href="new-work.css?v=21">
 </head>
 <body>
 
@@ -779,49 +785,49 @@ body[data-view="news"] .logo img, body[data-view="news"] footer.site .fine img {
   </div></div>
   <div class="wrap page-body work-grid" aria-label="Case studies">
     <a class="card work-card" href="#new-work/farmers-insurance">
-      <div class="media"><img src="./work-media/farmers-insurance-driveway.webp" alt="A woman holding paperwork talks with a Farmers Insurance representative in a driveway" loading="lazy" decoding="async"></div>
+      <div class="media"><img src="work-media/farmers-insurance-driveway.webp" alt="A woman holding paperwork talks with a Farmers Insurance representative in a driveway" loading="lazy" decoding="async"></div>
       <div class="meta">
         <div><small>Farmers Insurance</small><h3>Honesty Is Our Policy</h3></div>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 10h15M11 4l6 6-6 6"/></svg></span>
       </div>
     </a>
     <a class="card work-card" href="#new-work/lowes">
-      <div class="media"><img src="./work-media/lowes-nfl-thumbnail.webp" alt="Earn Your Sunday campaign still" loading="lazy" decoding="async"></div>
+      <div class="media"><img src="work-media/lowes-nfl-thumbnail.webp" alt="Earn Your Sunday campaign still" loading="lazy" decoding="async"></div>
       <div class="meta">
         <div><small>Lowe’s × NFL &amp; Lionel Messi</small><h3>We Help. You Save.</h3></div>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 10h15M11 4l6 6-6 6"/></svg></span>
       </div>
     </a>
     <a class="card work-card" href="#new-work/7-eleven-k-pop">
-      <div class="media"><img src="./work-media/7-eleven-kpop-thumbnail.webp" alt="A Convenient Love character poster set in a 7-Eleven" loading="lazy" decoding="async"></div>
+      <div class="media"><img src="work-media/7-eleven-kpop-thumbnail.webp" alt="A Convenient Love character poster set in a 7-Eleven" loading="lazy" decoding="async"></div>
       <div class="meta">
         <div><small>7-Eleven × K-Drama</small><h3>A Convenient Love</h3></div>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 10h15M11 4l6 6-6 6"/></svg></span>
       </div>
     </a>
     <a class="card work-card" href="#new-work/adobe">
-      <div class="media"><img src="./work-media/adobe-on-adobe-thumbnail.webp" alt="Collage of creative produced for Adobe" loading="lazy" decoding="async"></div>
+      <div class="media"><img src="work-media/adobe-on-adobe-thumbnail.webp" alt="Collage of creative produced for Adobe" loading="lazy" decoding="async"></div>
       <div class="meta">
         <div><small>Adobe</small><h3>Adobe<br>on Adobe</h3></div>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 10h15M11 4l6 6-6 6"/></svg></span>
       </div>
     </a>
     <a class="card work-card" href="#new-work/oreo">
-      <div class="media"><img src="./work-media/oreo-marvel-thumbnail.webp" alt="Limited-edition OREO × Marvel Stuf of Legends pack over a blue comic-book city" loading="lazy" decoding="async"></div>
+      <div class="media"><img src="work-media/oreo-marvel-thumbnail.webp" alt="Limited-edition OREO × Marvel Stuf of Legends pack over a blue comic-book city" loading="lazy" decoding="async"></div>
       <div class="meta">
         <div><small>Oreo</small><h3>Building OREO Fandom</h3></div>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 10h15M11 4l6 6-6 6"/></svg></span>
       </div>
     </a>
     <a class="card work-card" href="#new-work/i-health-azo">
-      <div class="media"><img src="./work-media/azo-thumbnail.webp" alt="Two people in an AZO campaign scene" loading="lazy" decoding="async"></div>
+      <div class="media"><img src="work-media/azo-thumbnail.webp" alt="Two people in an AZO campaign scene" loading="lazy" decoding="async"></div>
       <div class="meta">
         <div><small>i-Health × AZO</small><h3>We’ve Been There</h3></div>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 10h15M11 4l6 6-6 6"/></svg></span>
       </div>
     </a>
     <a class="card work-card" href="#new-work/hilton-influencer">
-      <div class="media"><img src="./work-media/hilton-influencer-thumbnail.webp" alt="Guests dining by the water at a Hilton property" loading="lazy" decoding="async"></div>
+      <div class="media"><img src="work-media/hilton-influencer-thumbnail.webp" alt="Guests dining by the water at a Hilton property" loading="lazy" decoding="async"></div>
       <div class="meta">
         <div><small>Hilton</small><h3>A Year of Influencer</h3></div>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 10h15M11 4l6 6-6 6"/></svg></span>
@@ -848,8 +854,8 @@ body[data-view="news"] .logo img, body[data-view="news"] footer.site .fine img {
 
     <div class="work-video-stack">
       <div class="work-video-stage">
-        <video class="farmers-main-video" controls playsinline preload="none" poster="./work-media/farmers-mrs-kay-poster.webp" aria-label="Farmers Insurance: Mrs. Kay">
-          <source src="./work-media/farmers-mrs-kay.mp4" type="video/mp4">
+        <video class="farmers-main-video" controls playsinline preload="none" poster="work-media/farmers-mrs-kay-poster.webp" aria-label="Farmers Insurance: Mrs. Kay">
+          <source src="work-media/farmers-mrs-kay.mp4" type="video/mp4">
         </video>
       </div>
     </div>
@@ -857,50 +863,50 @@ body[data-view="news"] .logo img, body[data-view="news"] footer.site .fine img {
       <div class="aligned-gallery-row farmers-gallery-spots">
         <figure class="farmers-gallery-film">
           <button class="work-play" type="button" aria-label="Play Honesty Is Our Policy 1">
-            <img class="work-poster" src="./work-media/farmers-policy-1-poster.webp" alt="" loading="lazy" decoding="async">
+            <img class="work-poster" src="work-media/farmers-policy-1-poster.webp" alt="" loading="lazy" decoding="async">
             <span aria-hidden="true">▶</span>
           </button>
           <video controls playsinline preload="none" hidden aria-label="Honesty Is Our Policy 1">
-            <source src="./work-media/farmers-policy-1.mp4" type="video/mp4">
+            <source src="work-media/farmers-policy-1.mp4" type="video/mp4">
           </video>
         </figure>
         <figure class="farmers-gallery-film">
           <button class="work-play" type="button" aria-label="Play Honesty Is Our Policy 2">
-            <img class="work-poster" src="./work-media/farmers-policy-2-poster.webp" alt="" loading="lazy" decoding="async">
+            <img class="work-poster" src="work-media/farmers-policy-2-poster.webp" alt="" loading="lazy" decoding="async">
             <span aria-hidden="true">▶</span>
           </button>
           <video controls playsinline preload="none" hidden aria-label="Honesty Is Our Policy 2">
-            <source src="./work-media/farmers-policy-2.mp4" type="video/mp4">
+            <source src="work-media/farmers-policy-2.mp4" type="video/mp4">
           </video>
         </figure>
       </div>
       <div class="aligned-gallery-row farmers-gallery-squares">
-        <figure><img src="./work-media/farmers-gallery-3.webp" alt="Subway platform ad reading “Coverage with no surprises? Surprising, we know.”" loading="lazy" decoding="async"></figure>
-        <figure><img src="./work-media/farmers-gallery-4.webp" alt="SubwayTakes × Farmers Insurance partnership artwork on subway doors" loading="lazy" decoding="async"></figure>
-        <figure><img src="./work-media/farmers-gallery-5.webp" alt="Farmers Insurance spokesperson displaying a coverage summary at a pink desk" loading="lazy" decoding="async"></figure>
-        <figure><img src="./work-media/slide-2-6.webp" alt="Farmers Insurance rooftop billboard reading “No surprises. No plot twists. No gotchas.”" loading="lazy" decoding="async"></figure>
-        <figure class="farmers-gallery-cast"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="./work-media/slide-2-1-motion.webp"><img src="./work-media/slide-2-7.webp" alt="Farmers Insurance campaign cast behind the brand logo" loading="lazy" decoding="async"></picture></figure>
-        <figure><img src="./work-media/slide-2-2.webp" alt="A man relaxing beside a pool in the Farmers Insurance campaign" loading="lazy" decoding="async"></figure>
-        <figure class="farmers-gallery-desk"><img src="./work-media/farmers-gallery-9.webp" alt="Pink campaign creative reading “At Farmers it’s just honesty.”" loading="lazy" decoding="async"></figure>
-        <figure><img src="./work-media/farmers-gallery-8.webp" alt="Pink Farmers Coverage on a Page ad reading “Clearly see what’s covered and what’s not.”" loading="lazy" decoding="async"></figure>
-        <figure class="farmers-gallery-poster"><img src="./work-media/slide-2-10.webp" alt="Outdoor poster reading “Hidden clauses have nowhere to hide.”" loading="lazy" decoding="async"></figure>
+        <figure><img src="work-media/farmers-gallery-3.webp" alt="Subway platform ad reading “Coverage with no surprises? Surprising, we know.”" loading="lazy" decoding="async"></figure>
+        <figure><img src="work-media/farmers-gallery-4.webp" alt="SubwayTakes × Farmers Insurance partnership artwork on subway doors" loading="lazy" decoding="async"></figure>
+        <figure><img src="work-media/farmers-gallery-5.webp" alt="Farmers Insurance spokesperson displaying a coverage summary at a pink desk" loading="lazy" decoding="async"></figure>
+        <figure><img src="work-media/slide-2-6.webp" alt="Farmers Insurance rooftop billboard reading “No surprises. No plot twists. No gotchas.”" loading="lazy" decoding="async"></figure>
+        <figure class="farmers-gallery-cast"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="/work-media/slide-2-1-motion.webp"><img src="work-media/slide-2-7.webp" alt="Farmers Insurance campaign cast behind the brand logo" loading="lazy" decoding="async"></picture></figure>
+        <figure><img src="work-media/slide-2-2.webp" alt="A man relaxing beside a pool in the Farmers Insurance campaign" loading="lazy" decoding="async"></figure>
+        <figure class="farmers-gallery-desk"><img src="work-media/farmers-gallery-9.webp" alt="Pink campaign creative reading “At Farmers it’s just honesty.”" loading="lazy" decoding="async"></figure>
+        <figure><img src="work-media/farmers-gallery-8.webp" alt="Pink Farmers Coverage on a Page ad reading “Clearly see what’s covered and what’s not.”" loading="lazy" decoding="async"></figure>
+        <figure class="farmers-gallery-poster"><img src="work-media/slide-2-10.webp" alt="Outdoor poster reading “Hidden clauses have nowhere to hide.”" loading="lazy" decoding="async"></figure>
       </div>
       <div class="aligned-gallery-row farmers-gallery-outdoor">
-        <figure><img src="./work-media/farmers-gallery-12.webp" alt="Pink Farmers Insurance campaign ad on the back of a city bus" loading="lazy" decoding="async"></figure>
-        <figure><img src="./work-media/slide-2-6.webp" alt="Wide view of the Farmers Insurance rooftop billboard" loading="lazy" decoding="async"></figure>
-        <figure class="farmers-gallery-halloween"><img src="./work-media/farmers-gallery-16.webp" alt="Digital outdoor ad reading “Honestly, the best home protection this Halloween? Good candy.”" loading="lazy" decoding="async"></figure>
+        <figure><img src="work-media/farmers-gallery-12.webp" alt="Pink Farmers Insurance campaign ad on the back of a city bus" loading="lazy" decoding="async"></figure>
+        <figure><img src="work-media/slide-2-6.webp" alt="Wide view of the Farmers Insurance rooftop billboard" loading="lazy" decoding="async"></figure>
+        <figure class="farmers-gallery-halloween"><img src="work-media/farmers-gallery-16.webp" alt="Digital outdoor ad reading “Honestly, the best home protection this Halloween? Good candy.”" loading="lazy" decoding="async"></figure>
       </div>
       <div class="aligned-gallery-row farmers-gallery-activation">
-        <figure><img src="./work-media/farmers-gallery-14.webp" alt="Instagram Reel featuring the Farmers Insurance Honesty Booth" loading="lazy" decoding="async"></figure>
-        <figure class="farmers-gallery-booth"><img src="./work-media/farmers-gallery-13.webp" alt="Visitors posing by the pink Farmers Insurance Honesty Booth" loading="lazy" decoding="async"></figure>
-        <figure><img src="./work-media/farmers-gallery-15.webp" alt="Pink Farmers Insurance bundling ad reading “Time is money. So is bundling.”" loading="lazy" decoding="async"></figure>
+        <figure><img src="work-media/farmers-gallery-14.webp" alt="Instagram Reel featuring the Farmers Insurance Honesty Booth" loading="lazy" decoding="async"></figure>
+        <figure class="farmers-gallery-booth"><img src="work-media/farmers-gallery-13.webp" alt="Visitors posing by the pink Farmers Insurance Honesty Booth" loading="lazy" decoding="async"></figure>
+        <figure><img src="work-media/farmers-gallery-15.webp" alt="Pink Farmers Insurance bundling ad reading “Time is money. So is bundling.”" loading="lazy" decoding="async"></figure>
         <figure class="farmers-gallery-film">
           <button class="work-play" type="button" aria-label="Play Farmers Social">
-            <img class="work-poster" src="./work-media/farmers-social-poster.webp" alt="" loading="lazy" decoding="async">
+            <img class="work-poster" src="work-media/farmers-social-poster.webp" alt="" loading="lazy" decoding="async">
             <span aria-hidden="true">▶</span>
           </button>
           <video controls playsinline preload="none" hidden aria-label="Farmers Social">
-            <source src="./work-media/farmers-social.mp4" type="video/mp4">
+            <source src="work-media/farmers-social.mp4" type="video/mp4">
           </video>
         </figure>
       </div>
@@ -938,9 +944,9 @@ body[data-view="news"] .logo img, body[data-view="news"] footer.site .fine img {
     <section class="lowes-campaign" aria-labelledby="lowes-nfl-campaign">
       <h2 id="lowes-nfl-campaign">NFL</h2>
       <div class="work-video">
-        <div class="work-video-stage" data-portrait="false">
+        <div class="work-video-stage lowes-nfl-film" data-portrait="false">
           <button class="work-play" type="button" data-embed="https://player.vimeo.com/video/1252483505?h=6f1ece8c66&amp;autoplay=1" aria-label="Play Earn Your Sunday">
-            <img class="work-poster" src="./work-media/slide-3-1.webp" alt="Earn Your Sunday campaign still" loading="lazy" decoding="async">
+            <img class="work-poster" src="work-media/slide-3-1.webp" alt="Earn Your Sunday campaign still" loading="lazy" decoding="async">
             <span aria-hidden="true">▶</span>
           </button>
         </div>
@@ -949,17 +955,17 @@ body[data-view="news"] .logo img, body[data-view="news"] footer.site .fine img {
       </div>
       <div class="work-gallery aligned-gallery nfl-gallery" aria-label="Lowe’s NFL campaign images and press coverage">
         <div class="aligned-gallery-row nfl-gallery-feature">
-          <figure style="--art-ratio: 639 / 617"><img src="./work-media/lowes-nfl-lineup-hd.webp" alt="Earn Your Sunday campaign lineup featuring NFL players with Lowe’s products" loading="lazy" decoding="async"></figure>
-          <figure style="--art-ratio: 1532 / 693"><img src="./work-media/lowes-nfl-yard-hd.webp?v=2" alt="Earn Your Sunday spot with NFL players getting a yard ready for game day" loading="lazy" decoding="async"></figure>
+          <figure style="--art-ratio: 639 / 617"><img src="work-media/lowes-nfl-lineup-hd.webp" alt="Earn Your Sunday campaign lineup featuring NFL players with Lowe’s products" loading="lazy" decoding="async"></figure>
+          <figure style="--art-ratio: 1532 / 693"><img src="work-media/lowes-nfl-yard-hd.webp?v=2" alt="Earn Your Sunday spot with NFL players getting a yard ready for game day" loading="lazy" decoding="async"></figure>
         </div>
         <div class="aligned-gallery-row nfl-gallery-partnership">
-          <figure style="--art-ratio: 1176 / 741"><img src="./work-media/lowes-nfl-associate-hd.webp" alt="Lowe’s associate speaking with NFL players in an Earn Your Sunday campaign still" loading="lazy" decoding="async"></figure>
-          <figure style="--art-ratio: 843 / 530"><img src="./work-media/lowes-nfl-lockup-hd.webp" alt="Lowe’s and NFL Official Partner of the NFL lockup on navy" loading="lazy" decoding="async"></figure>
+          <figure style="--art-ratio: 1176 / 741"><img src="work-media/lowes-nfl-associate-hd.webp" alt="Lowe’s associate speaking with NFL players in an Earn Your Sunday campaign still" loading="lazy" decoding="async"></figure>
+          <figure style="--art-ratio: 843 / 530"><img src="work-media/lowes-nfl-lockup-hd.webp" alt="Lowe’s and NFL Official Partner of the NFL lockup on navy" loading="lazy" decoding="async"></figure>
         </div>
         <div class="aligned-gallery-row nfl-gallery-press">
-          <figure style="--art-ratio: 1067 / 378"><img src="./work-media/lowes-nfl-adage-crop.webp" alt="Ad Age coverage of the Lowe’s NFL campaign featuring Christian McCaffrey and Travis Kelce" loading="lazy" decoding="async"></figure>
-          <figure style="--art-ratio: 1414 / 545"><img src="./work-media/lowes-nfl-gallery-7.webp" alt="Little Black Book coverage of the Earn Your Sunday campaign" loading="lazy" decoding="async"></figure>
-          <figure style="--art-ratio: 875 / 988"><img src="./work-media/lowes-nfl-gallery-8.webp" alt="Adweek coverage of Lowe’s NFL sponsorship and its Gen Z campaign" loading="lazy" decoding="async"></figure>
+          <figure style="--art-ratio: 1067 / 378"><img src="work-media/lowes-nfl-adage-crop.webp" alt="Ad Age coverage of the Lowe’s NFL campaign featuring Christian McCaffrey and Travis Kelce" loading="lazy" decoding="async"></figure>
+          <figure style="--art-ratio: 1414 / 545"><img src="work-media/lowes-nfl-gallery-7.webp" alt="Little Black Book coverage of the Earn Your Sunday campaign" loading="lazy" decoding="async"></figure>
+          <figure style="--art-ratio: 875 / 988"><img src="work-media/lowes-nfl-gallery-8.webp" alt="Adweek coverage of Lowe’s NFL sponsorship and its Gen Z campaign" loading="lazy" decoding="async"></figure>
         </div>
       </div>
     </section>
@@ -975,8 +981,8 @@ body[data-view="news"] .logo img, body[data-view="news"] footer.site .fine img {
         </div>
       </div>
       <div class="work-gallery messi-gallery" aria-label="Campaign images">
-        <figure><img src="./work-media/lowes-messi-celebration.webp" width="2048" height="1152" alt="Lowe’s and Messi campaign on the pitch" loading="lazy" decoding="async"></figure>
-        <figure><img src="./work-media/lowes-messi-phone-showcase.webp" width="1930" height="815" alt="Four mobile views from Lowe’s Messi campaign" loading="lazy" decoding="async"></figure>
+        <figure><img src="work-media/lowes-messi-celebration.webp" width="2048" height="1152" alt="Lowe’s and Messi campaign on the pitch" loading="lazy" decoding="async"></figure>
+        <figure><img src="work-media/lowes-messi-phone-showcase.webp" width="1930" height="815" alt="Four mobile views from Lowe’s Messi campaign" loading="lazy" decoding="async"></figure>
       </div>
     </section>
 
@@ -1000,7 +1006,7 @@ body[data-view="news"] .logo img, body[data-view="news"] footer.site .fine img {
       <div class="seven-feature-visual">
         <div class="work-video-stage seven-phone">
           <button class="work-play" type="button" data-embed="https://www.tiktok.com/player/v1/7701674593135627533?autoplay=1" aria-label="Play A Convenient Love on TikTok">
-            <img class="work-poster" src="./work-media/7-eleven-kpop-thumbnail.webp" alt="A Convenient Love character poster set in a 7-Eleven" loading="lazy" decoding="async">
+            <img class="work-poster" src="work-media/7-eleven-kpop-thumbnail.webp" alt="A Convenient Love character poster set in a 7-Eleven" loading="lazy" decoding="async">
             <span aria-hidden="true">▶</span>
           </button>
         </div>
@@ -1010,11 +1016,11 @@ body[data-view="news"] .logo img, body[data-view="news"] footer.site .fine img {
     </div>
     <div class="seven-gallery" aria-label="Campaign images">
       <div class="seven-phone-row">
-        <figure class="seven-phone"><img src="./work-media/7-eleven-kpop-character-man.webp?v=2" width="1234" height="1552" alt="A Convenient Love character poster with a man making finger hearts" loading="lazy" decoding="async"></figure>
-        <figure class="seven-phone"><img src="./work-media/7-eleven-kpop-character-woman.webp?v=2" width="1236" height="1552" alt="A Convenient Love character poster with a woman making a finger heart" loading="lazy" decoding="async"></figure>
-        <figure class="seven-phone"><img src="./work-media/7-eleven-kpop-episode-one.webp?v=2" width="1149" height="2048" alt="A Convenient Love episode one poster" loading="lazy" decoding="async"></figure>
+        <figure class="seven-phone"><img src="work-media/7-eleven-kpop-character-man.webp?v=2" width="1234" height="1552" alt="A Convenient Love character poster with a man making finger hearts" loading="lazy" decoding="async"></figure>
+        <figure class="seven-phone"><img src="work-media/7-eleven-kpop-character-woman.webp?v=2" width="1236" height="1552" alt="A Convenient Love character poster with a woman making a finger heart" loading="lazy" decoding="async"></figure>
+        <figure class="seven-phone"><img src="work-media/7-eleven-kpop-episode-one.webp?v=2" width="1149" height="2048" alt="A Convenient Love episode one poster" loading="lazy" decoding="async"></figure>
       </div>
-      <figure class="seven-press"><img src="./work-media/7-eleven-kpop-adweek-v2.webp" width="1724" height="1614" alt="Adweek coverage of the 7-Eleven miniseries, with the two leads in the campaign artwork" loading="lazy" decoding="async"></figure>
+      <figure class="seven-press"><img src="work-media/7-eleven-kpop-adweek-v2.webp" width="1724" height="1614" alt="Adweek coverage of the 7-Eleven miniseries, with the two leads in the campaign artwork" loading="lazy" decoding="async"></figure>
     </div>
 
     <nav class="work-case-nav" aria-label="Case study navigation">
@@ -1049,7 +1055,7 @@ body[data-view="news"] .logo img, body[data-view="news"] footer.site .fine img {
       <div class="work-video">
         <div class="work-video-stage adobe-sizzle" data-portrait="false">
           <button class="work-play" type="button" data-embed="https://player.vimeo.com/video/1214405647?h=33d0724a2e&amp;autoplay=1" aria-label="Play Adobe on Adobe sizzle">
-            <img class="work-poster" src="./work-media/slide-8-10.webp" alt="Collage of creative produced for Adobe" loading="lazy" decoding="async">
+            <img class="work-poster" src="work-media/slide-8-10.webp" alt="Collage of creative produced for Adobe" loading="lazy" decoding="async">
             <span aria-hidden="true">▶</span>
           </button>
         </div>
@@ -1062,25 +1068,25 @@ body[data-view="news"] .logo img, body[data-view="news"] footer.site .fine img {
     </div>
     <div class="work-gallery aligned-gallery adobe-gallery" aria-label="Campaign images">
       <div class="aligned-gallery-row" style="--art-columns: minmax(0, 1.7777778fr) minmax(0, 1.7777778fr)">
-        <figure style="--art-ratio: 1600 / 900"><img src="./work-media/adobe-gallery-creative-collage.webp" width="1600" height="900" alt="Collage of Adobe campaign artwork" loading="lazy" decoding="async"></figure>
-        <figure style="--art-ratio: 1600 / 900"><img src="./work-media/adobe-gallery-campaign-packaging.webp" width="1600" height="900" alt="Adobe campaign artwork on red product packaging" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 1600 / 900"><img src="work-media/adobe-gallery-creative-collage.webp" width="1600" height="900" alt="Collage of Adobe campaign artwork" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 1600 / 900"><img src="work-media/adobe-gallery-campaign-packaging.webp" width="1600" height="900" alt="Adobe campaign artwork on red product packaging" loading="lazy" decoding="async"></figure>
       </div>
       <div class="aligned-gallery-row" style="--art-columns: minmax(0, 1.6476553fr) minmax(0, 1.5823353fr) minmax(0, 1.6497462fr)">
-        <figure style="--art-ratio: 1300 / 789"><img src="./work-media/adobe-gallery-social-color.webp" width="1300" height="789" alt="Three colorful Adobe social video frames on phone mockups" loading="lazy" decoding="async"></figure>
-        <figure style="--art-ratio: 1057 / 668"><img src="./work-media/adobe-gallery-social-portrait.webp" width="1057" height="668" alt="Three Adobe social video frames featuring a creator on phone mockups" loading="lazy" decoding="async"></figure>
-        <figure style="--art-ratio: 1300 / 788"><img src="./work-media/adobe-gallery-social-tutorial.webp" width="1300" height="788" alt="Three Adobe social tutorial frames on phone mockups" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 1300 / 789"><img src="work-media/adobe-gallery-social-color.webp" width="1300" height="789" alt="Three colorful Adobe social video frames on phone mockups" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 1057 / 668"><img src="work-media/adobe-gallery-social-portrait.webp" width="1057" height="668" alt="Three Adobe social video frames featuring a creator on phone mockups" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 1300 / 788"><img src="work-media/adobe-gallery-social-tutorial.webp" width="1300" height="788" alt="Three Adobe social tutorial frames on phone mockups" loading="lazy" decoding="async"></figure>
       </div>
       <div class="aligned-gallery-row" style="--art-columns: minmax(0, 0.5000000fr) minmax(0, 1.3333333fr) minmax(0, 0.5436242fr) minmax(0, 1.0025381fr)">
-        <figure style="--art-ratio: 704 / 1408"><img src="./work-media/adobe-gallery-adobe-scan.webp?v=2" width="704" height="1408" alt="Localized Adobe Scan mobile ad" loading="lazy" decoding="async"></figure>
-        <figure style="--art-ratio: 1152 / 864"><img src="./work-media/adobe-gallery-korean-student.webp?v=2" width="1152" height="864" alt="Korean Adobe student offer campaign graphic" loading="lazy" decoding="async"></figure>
-        <figure style="--art-ratio: 810 / 1490"><img src="./work-media/adobe-gallery-document-cloud.webp" width="810" height="1490" alt="Localized Adobe Document Cloud mobile ad" loading="lazy" decoding="async"></figure>
-        <figure style="--art-ratio: 790 / 788"><img src="./work-media/adobe-gallery-esignatures.webp" width="790" height="788" alt="Adobe Acrobat Pro ad for last-minute e-signatures" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 704 / 1408"><img src="work-media/adobe-gallery-adobe-scan.webp?v=2" width="704" height="1408" alt="Localized Adobe Scan mobile ad" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 1152 / 864"><img src="work-media/adobe-gallery-korean-student.webp?v=2" width="1152" height="864" alt="Korean Adobe student offer campaign graphic" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 810 / 1490"><img src="work-media/adobe-gallery-document-cloud.webp" width="810" height="1490" alt="Localized Adobe Document Cloud mobile ad" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 790 / 788"><img src="work-media/adobe-gallery-esignatures.webp" width="790" height="788" alt="Adobe Acrobat Pro ad for last-minute e-signatures" loading="lazy" decoding="async"></figure>
       </div>
       <div class="aligned-gallery-row" style="--art-columns: minmax(0, 1.4589666fr) minmax(0, 0.5887324fr) minmax(0, 0.9775910fr) minmax(0, 1.7777778fr)">
-        <figure style="--art-ratio: 960 / 658"><img src="./work-media/adobe-gallery-editing-demo.webp" width="960" height="658" alt="Adobe video editing tutorial with a Korean-language caption" loading="lazy" decoding="async"></figure>
-        <figure style="--art-ratio: 627 / 1065"><img src="./work-media/adobe-gallery-max-activation.webp" width="627" height="1065" alt="Adobe MAX branded displays at a live event" loading="lazy" decoding="async"></figure>
-        <figure style="--art-ratio: 1047 / 1071"><img src="./work-media/adobe-gallery-campaign-posters.webp" width="1047" height="1071" alt="Colorful Adobe campaign poster compositions" loading="lazy" decoding="async"></figure>
-        <figure style="--art-ratio: 1600 / 900"><img src="./work-media/adobe-gallery-adobe-express.webp" width="1600" height="900" alt="Adobe Express wordmark on a color gradient" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 960 / 658"><img src="work-media/adobe-gallery-editing-demo.webp" width="960" height="658" alt="Adobe video editing tutorial with a Korean-language caption" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 627 / 1065"><img src="work-media/adobe-gallery-max-activation.webp" width="627" height="1065" alt="Adobe MAX branded displays at a live event" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 1047 / 1071"><img src="work-media/adobe-gallery-campaign-posters.webp" width="1047" height="1071" alt="Colorful Adobe campaign poster compositions" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 1600 / 900"><img src="work-media/adobe-gallery-adobe-express.webp" width="1600" height="900" alt="Adobe Express wordmark on a color gradient" loading="lazy" decoding="async"></figure>
       </div>
     </div>
 
@@ -1124,26 +1130,26 @@ Post Malone</h2>
     </div>
     <div class="work-gallery aligned-gallery oreo-gallery" aria-label="Campaign images">
       <div class="aligned-gallery-row" style="--art-columns: minmax(0, 1.7777778fr) minmax(0, 0.7500000fr)">
-        <figure class="oreo-marvel-packs" style="--art-ratio: 1600 / 900"><img src="./work-media/oreo-gallery-marvel-packs.webp" width="1600" height="900" alt="OREO and Marvel Stuf of Legends cookie packs" loading="lazy" decoding="async"></figure>
-        <figure style="--art-ratio: 774 / 1032"><img src="./work-media/oreo-gallery-marvel-embossments.webp" width="774" height="1032" alt="Marvel packaging and collectible cookie designs" loading="lazy" decoding="async"></figure>
+        <figure class="oreo-marvel-packs" style="--art-ratio: 1600 / 900"><img src="work-media/oreo-gallery-marvel-packs.webp" width="1600" height="900" alt="OREO and Marvel Stuf of Legends cookie packs" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 774 / 1032"><img src="work-media/oreo-gallery-marvel-embossments.webp" width="774" height="1032" alt="Marvel packaging and collectible cookie designs" loading="lazy" decoding="async"></figure>
       </div>
       <div class="aligned-gallery-row" style="--art-columns: minmax(0, 1.4016854fr) minmax(0, 0.8112500fr) minmax(0, 1.7517730fr)">
-        <figure style="--art-ratio: 998 / 712"><img src="./work-media/oreo-gallery-post-portrait.webp" width="998" height="712" alt="Post Malone holding the limited-edition OREO pack" loading="lazy" decoding="async"></figure>
-        <figure style="--art-ratio: 1298 / 1600"><img src="./work-media/oreo-gallery-post-pack.webp" width="1298" height="1600" alt="Post Malone with an oversized OREO package" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 998 / 712"><img src="work-media/oreo-gallery-post-portrait.webp" width="998" height="712" alt="Post Malone holding the limited-edition OREO pack" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 1298 / 1600"><img src="work-media/oreo-gallery-post-pack.webp" width="1298" height="1600" alt="Post Malone with an oversized OREO package" loading="lazy" decoding="async"></figure>
         <div class="oreo-post-panels" role="group" aria-label="Post Malone campaign apparel" style="--art-ratio: 1482 / 846">
-          <figure><img src="./work-media/oreo-gallery-post-shirt-left.webp" width="487" height="840" alt="Post Malone’s Taste Twist OREO campaign shirt" loading="lazy" decoding="async"></figure>
-          <figure><img src="./work-media/oreo-gallery-post-unboxing.webp" width="480" height="840" alt="Creator unboxing the Post Malone OREO campaign shirt" loading="lazy" decoding="async"></figure>
-          <figure><img src="./work-media/oreo-gallery-post-shirt-right.webp" width="478" height="840" alt="Close-up of the Taste Twist graphics on the OREO campaign shirt" loading="lazy" decoding="async"></figure>
+          <figure><img src="work-media/oreo-gallery-post-shirt-left.webp" width="487" height="840" alt="Post Malone’s Taste Twist OREO campaign shirt" loading="lazy" decoding="async"></figure>
+          <figure><img src="work-media/oreo-gallery-post-unboxing.webp" width="480" height="840" alt="Creator unboxing the Post Malone OREO campaign shirt" loading="lazy" decoding="async"></figure>
+          <figure><img src="work-media/oreo-gallery-post-shirt-right.webp" width="478" height="840" alt="Close-up of the Taste Twist graphics on the OREO campaign shirt" loading="lazy" decoding="async"></figure>
         </div>
       </div>
       <div class="aligned-gallery-row" style="--art-columns: minmax(0, 1.7777778fr) minmax(0, 1.7767221fr) minmax(0, 2.2471910fr)">
-        <figure style="--art-ratio: 1600 / 900"><img src="./work-media/oreo-gallery-post-cookie.webp" width="1600" height="900" alt="Limited-edition OREO cookies arranged in a dark grid" loading="lazy" decoding="async"></figure>
-        <figure class="oreo-post-planet" style="--art-ratio: 1496 / 842"><img src="./work-media/oreo-gallery-post-planet.webp" width="1496" height="842" alt="Giant OREO cookie in the campaign’s landscape" loading="lazy" decoding="async"></figure>
-        <figure style="--art-ratio: 1600 / 712"><img src="./work-media/oreo-gallery-post-embossments.webp" width="1600" height="712" alt="OREO cookie embossments designed with Post Malone" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 1600 / 900"><img src="work-media/oreo-gallery-post-cookie.webp" width="1600" height="900" alt="Limited-edition OREO cookies arranged in a dark grid" loading="lazy" decoding="async"></figure>
+        <figure class="oreo-post-planet" style="--art-ratio: 1496 / 842"><img src="work-media/oreo-gallery-post-planet.webp" width="1496" height="842" alt="Giant OREO cookie in the campaign’s landscape" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 1600 / 712"><img src="work-media/oreo-gallery-post-embossments.webp" width="1600" height="712" alt="OREO cookie embossments designed with Post Malone" loading="lazy" decoding="async"></figure>
       </div>
       <div class="aligned-gallery-row" style="--art-columns: minmax(0, 1.9826518fr) minmax(0, 2.0000000fr)">
-        <figure style="--art-ratio: 1600 / 807"><img src="./work-media/oreo-gallery-post-late-show.webp" width="1600" height="807" alt="The Late Show covering the OREO and Post Malone collaboration" loading="lazy" decoding="async"></figure>
-        <figure style="--art-ratio: 1600 / 800"><img src="./work-media/oreo-gallery-post-cbs.webp" width="1600" height="800" alt="CBS Mornings covering the OREO and Post Malone collaboration" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 1600 / 807"><img src="work-media/oreo-gallery-post-late-show.webp" width="1600" height="807" alt="The Late Show covering the OREO and Post Malone collaboration" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 1600 / 800"><img src="work-media/oreo-gallery-post-cbs.webp" width="1600" height="800" alt="CBS Mornings covering the OREO and Post Malone collaboration" loading="lazy" decoding="async"></figure>
       </div>
     </div>
 
@@ -1173,7 +1179,7 @@ Post Malone</h2>
     <div class="work-video">
       <div class="work-video-stage azo-film" data-portrait="false">
         <button class="work-play" type="button" data-embed="https://www.youtube-nocookie.com/embed/JECJ57EfdOA?autoplay=1" aria-label="Play We’ve Been There">
-          <img class="work-poster" src="./work-media/slide-13-4.webp" alt="Two people in an AZO campaign scene" loading="lazy" decoding="async">
+          <img class="work-poster" src="work-media/slide-13-4.webp" alt="Two people in an AZO campaign scene" loading="lazy" decoding="async">
           <span aria-hidden="true">▶</span>
         </button>
       </div>
@@ -1185,14 +1191,14 @@ Post Malone</h2>
     </div>
     <div class="work-gallery aligned-gallery azo-gallery" aria-label="Campaign images">
       <div class="aligned-gallery-row" style="--art-columns: minmax(0, 0.8000000fr) minmax(0, 0.8000000fr) minmax(0, 0.8000000fr)">
-        <figure style="--art-ratio: 720 / 900"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="./work-media/azo-gallery-social-stories-motion.webp"><img src="./work-media/azo-gallery-social-stories.webp" width="720" height="900" alt="AZO social creative with personal stories" loading="lazy" decoding="async"></picture></figure>
-        <figure style="--art-ratio: 720 / 900"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="./work-media/azo-gallery-health-facts-motion.webp"><img src="./work-media/azo-gallery-health-facts.webp" width="720" height="900" alt="AZO social creative sharing women’s health facts" loading="lazy" decoding="async"></picture></figure>
-        <figure style="--art-ratio: 1080 / 1350"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="./work-media/azo-gallery-campaign-conversation-motion.webp"><img src="./work-media/azo-gallery-campaign-conversation.webp" width="1080" height="1350" alt="Two women in an AZO campaign conversation" loading="lazy" decoding="async"></picture></figure>
+        <figure style="--art-ratio: 720 / 900"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="/work-media/azo-gallery-social-stories-motion.webp"><img src="work-media/azo-gallery-social-stories.webp" width="720" height="900" alt="AZO social creative with personal stories" loading="lazy" decoding="async"></picture></figure>
+        <figure style="--art-ratio: 720 / 900"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="/work-media/azo-gallery-health-facts-motion.webp"><img src="work-media/azo-gallery-health-facts.webp" width="720" height="900" alt="AZO social creative sharing women’s health facts" loading="lazy" decoding="async"></picture></figure>
+        <figure style="--art-ratio: 1080 / 1350"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="/work-media/azo-gallery-campaign-conversation-motion.webp"><img src="work-media/azo-gallery-campaign-conversation.webp" width="1080" height="1350" alt="Two women in an AZO campaign conversation" loading="lazy" decoding="async"></picture></figure>
       </div>
       <div class="aligned-gallery-row" style="--art-columns: minmax(0, 0.5633803fr) minmax(0, 0.5625000fr) minmax(0, 2.5276461fr)">
-        <figure style="--art-ratio: 640 / 1136"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="./work-media/azo-gallery-doorway-spot-motion.webp"><img src="./work-media/azo-gallery-doorway-spot.webp" width="640" height="1136" alt="AZO vertical campaign clip featuring a woman in a green dress" loading="lazy" decoding="async"></picture></figure>
-        <figure style="--art-ratio: 900 / 1600"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="./work-media/azo-gallery-social-spot-motion.webp"><img src="./work-media/azo-gallery-social-spot.webp" width="900" height="1600" alt="Woman in an AZO social campaign spot" loading="lazy" decoding="async"></picture></figure>
-        <figure style="--art-ratio: 1600 / 633"><img src="./work-media/azo-gallery-press-coverage.webp" width="1600" height="633" alt="Press coverage titled AZO Rejects Health Clichés to Help Women Feel Normal Again" loading="lazy" decoding="async"></figure>
+        <figure style="--art-ratio: 640 / 1136"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="/work-media/azo-gallery-doorway-spot-motion.webp"><img src="work-media/azo-gallery-doorway-spot.webp" width="640" height="1136" alt="AZO vertical campaign clip featuring a woman in a green dress" loading="lazy" decoding="async"></picture></figure>
+        <figure style="--art-ratio: 900 / 1600"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="/work-media/azo-gallery-social-spot-motion.webp"><img src="work-media/azo-gallery-social-spot.webp" width="900" height="1600" alt="Woman in an AZO social campaign spot" loading="lazy" decoding="async"></picture></figure>
+        <figure style="--art-ratio: 1600 / 633"><img src="work-media/azo-gallery-press-coverage.webp" width="1600" height="633" alt="Press coverage titled AZO Rejects Health Clichés to Help Women Feel Normal Again" loading="lazy" decoding="async"></figure>
       </div>
     </div>
 
@@ -1221,35 +1227,35 @@ Post Malone</h2>
 
     <div class="work-gallery hilton-gallery" aria-label="Hilton creator campaign images">
       <figure>
-        <img src="./work-media/hilton-gallery-paris.webp" width="900" height="1380" alt="Creator filming from a Paris terrace with the Eiffel Tower behind her" loading="lazy" decoding="async">
+        <img src="work-media/hilton-gallery-paris.webp" width="900" height="1380" alt="Creator filming from a Paris terrace with the Eiffel Tower behind her" loading="lazy" decoding="async">
         <figcaption>@prettylittlefawn</figcaption>
       </figure>
       <figure>
-        <img src="./work-media/hilton-gallery-f1.webp" width="900" height="1380" alt="Creator wearing headphones trackside at a Formula 1 event" loading="lazy" decoding="async">
+        <img src="work-media/hilton-gallery-f1.webp" width="900" height="1380" alt="Creator wearing headphones trackside at a Formula 1 event" loading="lazy" decoding="async">
         <figcaption>@lucabish</figcaption>
       </figure>
       <figure>
-        <img src="./work-media/hilton-gallery-tennis.webp" width="900" height="1380" alt="Creator courtside at a ballroom tennis event" loading="lazy" decoding="async">
+        <img src="work-media/hilton-gallery-tennis.webp" width="900" height="1380" alt="Creator courtside at a ballroom tennis event" loading="lazy" decoding="async">
         <figcaption>@katebartlett</figcaption>
       </figure>
       <figure>
-        <img src="./work-media/hilton-gallery-rooftop.webp" width="900" height="1380" alt="Three creators at a red-checkered table on a rooftop" loading="lazy" decoding="async">
+        <img src="work-media/hilton-gallery-rooftop.webp" width="900" height="1380" alt="Three creators at a red-checkered table on a rooftop" loading="lazy" decoding="async">
         <figcaption>@streethearts</figcaption>
       </figure>
       <figure>
-        <img src="./work-media/hilton-gallery-guest-room.webp" width="900" height="1380" alt="Overhead view of a guest lying in a hotel bed" loading="lazy" decoding="async">
+        <img src="work-media/hilton-gallery-guest-room.webp" width="900" height="1380" alt="Overhead view of a guest lying in a hotel bed" loading="lazy" decoding="async">
         <figcaption>@allthatisshe</figcaption>
       </figure>
       <figure>
-        <img src="./work-media/hilton-gallery-poolside.webp" width="900" height="1380" alt="Guests playing backgammon beside a pool" loading="lazy" decoding="async">
+        <img src="work-media/hilton-gallery-poolside.webp" width="900" height="1380" alt="Guests playing backgammon beside a pool" loading="lazy" decoding="async">
         <figcaption>@oskarbakke</figcaption>
       </figure>
       <figure>
-        <img src="./work-media/hilton-gallery-inventors-assistant.webp" width="900" height="1380" alt="Hotel exterior from The Inventor’s Assistant" loading="lazy" decoding="async">
+        <img src="work-media/hilton-gallery-inventors-assistant.webp" width="900" height="1380" alt="Hotel exterior from The Inventor’s Assistant" loading="lazy" decoding="async">
         <figcaption>@krystal_bick</figcaption>
       </figure>
       <figure>
-        <img src="./work-media/hilton-gallery-dining.webp" width="900" height="1380" alt="Creator tasting a meal with chopsticks" loading="lazy" decoding="async">
+        <img src="work-media/hilton-gallery-dining.webp" width="900" height="1380" alt="Creator tasting a meal with chopsticks" loading="lazy" decoding="async">
         <figcaption class="hilton-creator-top">@matthewryle</figcaption>
       </figure>
     </div>
@@ -1270,7 +1276,7 @@ Post Malone</h2>
   <div class="wrap page-body wins-body news-stories">
     <article class="win l">
       <div class="win-media">
-        <figure class="clip"><img src="./work-media/news-360i.webp" width="1536" height="1024" alt="Ad Age clipping about the Dentsu Creative 360i relaunch" loading="lazy" decoding="async"></figure>
+        <figure class="clip"><img src="work-media/news-360i.webp" width="1536" height="1024" alt="Ad Age clipping about the Dentsu Creative 360i relaunch" loading="lazy" decoding="async"></figure>
       </div>
       <div class="win-copy">
         <h3 class="news-brand-case">360i</h3>
@@ -1281,7 +1287,7 @@ Post Malone</h2>
     </article>
     <article class="win r">
       <div class="win-media">
-        <figure class="clip"><img src="./work-media/news-michael-aimette.webp?v=3" width="1577" height="1484" alt="Ad Age clipping announcing Michael Aimette as U.S. chief creative officer" loading="lazy" decoding="async"></figure>
+        <figure class="clip"><img src="work-media/news-michael-aimette.webp?v=3" width="1577" height="1484" alt="Ad Age clipping announcing Michael Aimette as U.S. chief creative officer" loading="lazy" decoding="async"></figure>
       </div>
       <div class="win-copy">
         <h3>Michael Aimette</h3>
@@ -1292,7 +1298,7 @@ Post Malone</h2>
     </article>
     <article class="win l">
       <div class="win-media">
-        <figure class="clip"><img src="./work-media/news-phil-gaughran.webp" width="1358" height="1148" alt="Little Black Book clipping announcing Phil Gaughran as Americas CEO" loading="lazy" decoding="async"></figure>
+        <figure class="clip"><img src="work-media/news-phil-gaughran.webp" width="1358" height="1148" alt="Little Black Book clipping announcing Phil Gaughran as Americas CEO" loading="lazy" decoding="async"></figure>
       </div>
       <div class="win-copy">
         <h3>Phil Gaughran</h3>
@@ -1319,7 +1325,7 @@ Phil spoke about why creative and media go hand in hand and how that collaborati
     </article>
     <article class="win l">
       <div class="win-media">
-        <figure class="clip"><img src="./work-media/news-amy-thorne.webp?v=3" width="1265" height="1163" alt="Campaign US 2026 Inspiring Women clipping with Amy Thorne’s portrait" loading="lazy" decoding="async"></figure>
+        <figure class="clip"><img src="work-media/news-amy-thorne.webp?v=3" width="1265" height="1163" alt="Campaign US 2026 Inspiring Women clipping with Amy Thorne’s portrait" loading="lazy" decoding="async"></figure>
       </div>
       <div class="win-copy">
         <h3>Amy Thorne</h3>
@@ -1330,7 +1336,7 @@ Phil spoke about why creative and media go hand in hand and how that collaborati
     </article>
     <article class="win r">
       <div class="win-media news-full-clipping">
-        <figure class="clip"><img src="./work-media/news-sadie-schabdach.webp?v=3" width="920" height="920" alt="She Runs It Changing the Game recognition and Paradigm Shift honoree graphic for Sadie Schabdach" loading="lazy" decoding="async"></figure>
+        <figure class="clip"><img src="work-media/news-sadie-schabdach.webp?v=3" width="920" height="920" alt="She Runs It Changing the Game recognition and Paradigm Shift honoree graphic for Sadie Schabdach" loading="lazy" decoding="async"></figure>
       </div>
       <div class="win-copy">
         <h3>Sadie Schabdach</h3>
@@ -1380,27 +1386,16 @@ Phil spoke about why creative and media go hand in hand and how that collaborati
       </div>
     </section>
 
-    <h3 class="tools-head reveal">The tools</h3>
-    <ul class="tools">
-      <li><a href="https://vimeo.com/1168931396/65e822761c?share=copy&fl=sv&fe=ci" target="_blank" rel="noopener"><span>Audience Builder</span><span class="svc-btn">Watch demo</span></a></li>
-      <li><a href="https://vimeo.com/1168628052/d37b02eb0a?share=copy&fl=sv&fe=ci" target="_blank" rel="noopener"><span>Strategy Builder</span><span class="svc-btn">Watch demo</span></a></li>
-      <li><a href="https://vimeo.com/1168627935/c665d009de?share=copy&fl=sv&fe=ci" target="_blank" rel="noopener"><span>Idea Builder</span><span class="svc-btn">Watch demo</span></a></li>
-      <li><a href="https://vimeo.com/1168627562/0d1b7fdac1?share=copy&fl=sv&fe=ci" target="_blank" rel="noopener"><span>Copy Engine</span><span class="svc-btn">Watch demo</span></a></li>
-      <li><a href="https://vimeo.com/1247063328/51a8ad3b7b?share=copy" target="_blank" rel="noopener"><span>GenStudio Dentsu+</span><span class="svc-btn">Watch demo</span></a></li>
-      <li><a href="https://vimeo.com/1168627527/f562e07ec1?share=copy&fl=sv&fe=ci" target="_blank" rel="noopener"><span>Asset Optimizer</span><span class="svc-btn">Watch demo</span></a></li>
-      <li><a href="https://vimeo.com/1168627639/4d00a7a344?share=copy&fl=sv&fe=ci" target="_blank" rel="noopener"><span>DCO</span><span class="svc-btn">Watch demo</span></a></li>
-      <li><a href="https://vimeo.com/1168627689/bf9babf3a9?share=copy&fl=sv&fe=ci" target="_blank" rel="noopener"><span>Distribution Engine</span><span class="svc-btn">Watch demo</span></a></li>
-      <li><a href="https://vimeo.com/1247063331/544621a7d7?share=copy" target="_blank" rel="noopener"><span>Integrated Intelligence Engine</span><span class="svc-btn">Watch demo</span></a></li>
-    </ul>
-
-    <div class="feature"><div class="inner">
-      <h3>GenStudio+ in action</h3>
-      <p>A longer look at how we bring Adobe GenStudio+ into client work, from brief to&nbsp;distribution.</p>
-      <div class="btns">
-        <a class="btn" href="https://vimeo.com/1168627736/43e8206fcd?share=copy&fl=sv&fe=ci" target="_blank" rel="noopener">Watch the full demo</a>
-        <a class="btn" href="https://vimeo.com/1168627689/bf9babf3a9?share=copy" target="_blank" rel="noopener">Distribution Engine for Adobe</a>
-      </div>
-    </div></div>
+    <h3 class="tools-head reveal" id="tech-tools-heading">THE TOOLS IN ACTION</h3>
+    <div class="work-video-stage tech-tools-stage">
+      <video class="tech-tools-video" controls playsinline preload="metadata" poster="work-media/tech-tools-poster.webp" aria-labelledby="tech-tools-heading">
+        <source src="work-media/tech-tools-in-action.mp4" type="video/mp4">
+        <a href="work-media/tech-tools-in-action.mp4">Open The Tools in Action video</a>
+      </video>
+      <button class="work-play" type="button" aria-label="Play The Tools in Action" hidden>
+        <span aria-hidden="true">▶</span>
+      </button>
+    </div>
   </div>
 </section>
 
@@ -1628,11 +1623,25 @@ Phil spoke about why creative and media go hand in hand and how that collaborati
   window.addEventListener("resize", function () { alignLetter(); placePinwheel(); placeWinsHead(); placeNewsHead(); placeSectionMotion(); placeFooterPinwheel(); updateReveals(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { alignLetter(); placePinwheel(); placeWinsHead(); placeNewsHead(); placeSectionMotion(); placeFooterPinwheel(); });
 
+  var techVideo = document.querySelector(".tech-tools-video");
+  var techPlay = document.querySelector(".tech-tools-stage > .work-play");
+  techVideo.controls = false;
+  techPlay.hidden = false;
+  techPlay.addEventListener("click", function () {
+    techPlay.hidden = true;
+    techVideo.controls = true;
+    techVideo.focus({ preventScroll: true });
+    techVideo.play().catch(function () {
+      // Native controls remain available if the browser rejects this play request.
+    });
+  });
+
   function route() {
     var h = window.location.hash.replace("#", "") || "home";
     if (h === "new-work/lowes-nfl" || h === "new-work/lowes-messi") h = "new-work/lowes";
     var isCase = h.indexOf("new-work/") === 0 && document.getElementById(h);
     if (!isCase && names.indexOf(h) === -1) h = "home";
+    if (h !== "tech") techVideo.pause();
     var sectionName = isCase ? "new-work" : h;
     document.body.setAttribute("data-view", sectionName);
     document.querySelectorAll(".work-case iframe").forEach(function (frame) {
@@ -1671,6 +1680,6 @@ Phil spoke about why creative and media go hand in hand and how that collaborati
   });
 })();
 </script>
-<script src="./new-work.js?v=2" defer></script>
+<script src="new-work.js?v=2" defer></script>
 </body>
 </html>

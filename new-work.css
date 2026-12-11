@@ -129,7 +129,7 @@
   position: absolute;
   inset: 0;
   z-index: 2;
-  background: url("./work-media/7-eleven-phone-frame.webp") center / 100% 100% no-repeat;
+  background: url("/work-media/7-eleven-phone-frame.webp") center / 100% 100% no-repeat;
   pointer-events: none;
 }
 .seven-feature-visual {
@@ -145,7 +145,7 @@
   inset: -16px;
   z-index: -1;
   background: linear-gradient(#111c1940, #111c1959),
-    url("./work-media/7-eleven-kpop-thumbnail.webp") center 38% / cover no-repeat;
+    url("/work-media/7-eleven-kpop-thumbnail.webp") center 38% / cover no-repeat;
   filter: blur(9px);
 }
 .seven-feature .seven-phone {
@@ -175,6 +175,7 @@
   transform-origin: left center;
 }
 .seven-phone > img { --poster-width: 91%; right: auto; }
+.lowes-nfl-film:has(> iframe) > .work-play,
 .adobe-sizzle:has(> iframe) > .work-play,
 .azo-film:has(> iframe) > .work-play,
 .seven-feature .seven-phone:has(> iframe) > .work-play { display: none; }
