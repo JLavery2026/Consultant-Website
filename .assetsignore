@@ -1,0 +1,8 @@
+/.git/
+/node_modules/
+/wrangler.jsonc
+/password-gate.mjs
+/README.md
+/.env*
+/.dev.vars*
+/deploy-gate.mjs
